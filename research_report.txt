@@ -1,0 +1,6 @@
+
+    AgntID is a runtime access control platform for AI agents.
+    It evaluates tool calls against policy and task intent.
+    It can allow, narrow, or block tool actions.
+    It supports MCP-based tool access.
+    

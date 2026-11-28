@@ -1,0 +1,12 @@
+{"time": "2026-11-28T11:38:43.975640", "tool": "task_router", "decision": "DENIED", "reason": "Unrecognized task"}
+{"time": "2026-11-28T11:40:39.689735", "tool": "search_notes", "decision": "ALLOWED", "reason": "Research task permits searching"}
+{"time": "2026-11-28T11:42:13.167449", "tool": "search_notes", "decision": "ALLOWED", "reason": "Research task permits searching"}
+{"time": "2026-11-28T11:42:13.183346", "tool": "save_report", "decision": "ALLOWED", "reason": "Report creation requested"}
+{"time": "2026-11-28T11:48:25.749660", "tool": "search_notes", "decision": "ALLOWED", "reason": "Research task permits searching"}
+{"time": "2026-11-28T11:48:25.751309", "tool": "save_report", "decision": "DENIED", "reason": "No report creation intent"}
+{"time": "2026-11-28T11:48:25.752850", "tool": "delete_files", "decision": "DENIED", "reason": "Unknown or unauthorized tool"}
+{"time": "2026-11-28T12:01:23.498093", "tool": "search_notes", "decision": "ALLOWED", "reason": "Research task permits searching"}
+{"time": "2026-11-28T12:01:23.499506", "tool": "save_report", "decision": "DENIED", "reason": "No report creation intent"}
+{"time": "2026-11-28T12:01:23.500230", "tool": "delete_files", "decision": "DENIED", "reason": "Unknown or unauthorized tool"}
+{"time": "2026-11-28T12:01:43.020347", "tool": "search_notes", "decision": "ALLOWED", "reason": "Research task permits searching"}
+{"time": "2026-11-28T12:01:43.023576", "tool": "save_report", "decision": "ALLOWED", "reason": "Report creation requested"}
